@@ -16,6 +16,7 @@ export default function HomePage() {
         <h2 className="text-lg text-center">Hi there! Welcome to the home page.</h2>
         <h2 className="text-md text-center">My name Is Mustafa And I Am learning Next.js to build modern web applications.</h2>
         <h2 className="text-sm text-center">This is the Main Page for OS Project</h2>
+        <h3 className="text-lg text-center border border-white/20 p-4 m-4">This Text will only show to Test Page before merge with main page</h3>
       </main>
 
     </div>
